@@ -1,0 +1,42 @@
+{
+  "extraction": {
+    "load_id": "LD64408",
+    "origin": {
+      "city": "Miami",
+      "state": "FL",
+      "zip": null
+    },
+    "destination": {
+      "city": "San Jose",
+      "state": "CA",
+      "zip": null
+    },
+    "pickup_date": "2026-07-28",
+    "delivery_date": "2026-08-05",
+    "equipment_type": "flatbed",
+    "line_haul_rate": 500.0,
+    "fuel_surcharge": null,
+    "total_rate": 700.0,
+    "weight_lbs": null,
+    "commodity": "Ceramics, Commodity_t",
+    "confidence": "medium"
+  },
+  "issues": [
+    {
+      "code": "missing_optional_field",
+      "severity": "info",
+      "message": "'fuel_surcharge' is missing"
+    },
+    {
+      "code": "missing_optional_field",
+      "severity": "info",
+      "message": "'weight_lbs' is missing"
+    },
+    {
+      "code": "totals_mismatch",
+      "severity": "soft",
+      "message": "line_haul (500.0) + fuel (0) = 500.0, but total_rate is 700.0. Probably an accessorial charge we don't model; confirm the payable total."
+    }
+  ],
+  "attempts": 1
+}

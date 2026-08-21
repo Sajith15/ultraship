@@ -1,0 +1,32 @@
+{
+  "extraction": {
+    "load_id": "LD64407",
+    "origin": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60601"
+    },
+    "destination": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "10012"
+    },
+    "pickup_date": "2026-07-31",
+    "delivery_date": "2026-08-02",
+    "equipment_type": "flatbed",
+    "line_haul_rate": 50.0,
+    "fuel_surcharge": null,
+    "total_rate": 50.0,
+    "weight_lbs": 422.0,
+    "commodity": "Ceramics",
+    "confidence": "high"
+  },
+  "issues": [
+    {
+      "code": "missing_optional_field",
+      "severity": "info",
+      "message": "'fuel_surcharge' is missing"
+    }
+  ],
+  "attempts": 1
+}

@@ -1,0 +1,78 @@
+CARRIER RATE & LOAD CONFIRMATION
+9456 Laguna Springs Drive, Elk Grove, CA, USA, Elk Grove
+California 95758-7987
+9456 Laguna Springs Drive, Elk Grove, CA, USA	Mailing Address:
+12312312333	Phone:
++12345678901	Fax:
+test@gmail.com	After hour Contact:
+DETAIL VALUE
+Dispatcher Test User Ultraship
+Phone +111111111111
+Email testuser@ultraship.ai
+Reference ID LD64407
+Booked On 28-Jul-2026
+Rate Con Date 28-Jul-2026
+Pickup Date 31-Jul-2026
+Carrier Details
+CARRIER MC # PHONE EQUIPMENT AGREED AMOUNT (USD) SIZE (IN FEET)
+10314803 CANADA INC MC1146347 (905) 670-6882 Flatbed $50.00 USD 10
+Stops
+# Stops Date/Time Commodity
+1 Pickup
+test automation pickup
+Illinois State Police, 100
+W Randolph St, Chicago,
+IL 60601, USA
+PO/Container No
+363028
+Load Type
+FTL
+Appt Type
+appointment
+Shipping Date & Time
+07/31/2026
+Appointment Time
+-
+S.
+No
+Commodity Weight Quantity
+1 Ceramics 422 10
+Description
+Automation pickup description
+2 Drop
+test automation drop
+New York University
+Jeffrey S. Gould
+Welcome Center, 50 W
+4th Street, New York, NY
+10012, USA
+PO/Container No
+816843
+Load Type
+FTL
+Appt Type
+fcfs
+Delivery Date & Time
+08/02/2026
+Appointment Time
+-
+S.
+No
+Commodity Weight Quantity
+1 Ceramics 422 10
+Description
+This is automation drop location
+Rate Breakdown
+Base Carrier Rate 50.00 USD
+Total 50.00 USD
+Shipper Instructions (Sample)
+Please check in with the shipping office upon arrival. Freight must be loaded according to the scheduled appointment
+time. Contact the shipper immediately if any delays are expected.
+Powered by UltraShip TMS
+Carrier Instructions (Sample)
+Driver must call dispatch after pickup and provide status updates every morning. Submit signed POD within 24 hours of
+delivery to avoid payment delays
+Driver Details
+DRIVER NAME CELL NO TRUCK NO TRAILER NO
+Playwright Driver (415) 555-5072 68972 24912
+Accepted by Date Signature

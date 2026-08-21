@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rateconf"
+version = "0.1.0"
+description = "Rate confirmation extraction pipeline (UltraShip AI skill test)"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.12",
+    "requests>=2.32",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = ["rateconf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
